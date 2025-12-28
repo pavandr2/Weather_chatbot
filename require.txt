@@ -1,0 +1,7 @@
+dotenv
+pip
+langchain
+langchain-openai
+langgraph
+requests
+IPython
